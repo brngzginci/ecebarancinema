@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;500;700&family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700&family=Pacifico&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", sans-serif;
+  --font-cute: "Comfortaa", sans-serif;
+  --font-cursive: "Caveat", cursive;
+  --font-romantic: "Pacifico", cursive;
+}
+
+@layer utilities {
+  /* Cute custom styles */
+  .heartbeat {
+    animation: heartBeat 1.5s infinite;
+  }
+}
+
+@keyframes heartBeat {
+  0% { transform: scale(1); }
+  14% { transform: scale(1.1); }
+  28% { transform: scale(1); }
+  42% { transform: scale(1.1); }
+  70% { transform: scale(1); }
+}
+
